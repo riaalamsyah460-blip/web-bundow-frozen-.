@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bundow Frozen Food — Olahan makanan beku praktis, lezat, dan higienis untuk keluarga. Praktikum Ujian Akhir Kelompok 9 VII Fushilat.">
+  <title>Bundow Frozen Food — Praktis, Lezat & Berkualitas</title>
+
+  <!-- Typography: Plus Jakarta Sans (Body & UI) + Instrument Serif (Editorial Display) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==================== HEADER & NAVIGASI ==================== -->
+  <header class="header">
+    <div class="container header-wrap">
+      <!-- Brand Logo -->
+      <a href="#beranda" class="brand">
+        <span class="brand-name">bun<strong>dow</strong><span class="brand-dot">.</span></span>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi">
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#beranda" class="nav-link">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#keunggulan" class="nav-link">Standar Mutu</a>
+        <a href="#produk" class="nav-link">Katalog Menu</a>
+        <a href="#tim" class="nav-link">Tim Pengembang</a>
+        <a href="#testimoni" class="nav-link">Ulasan</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20ingin%20tanya%20produk%20frozen%20food" target="_blank" rel="noopener" class="btn-nav-wa">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.06c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.16 8.16 0 0 1-1.25-4.29c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.4 3.61 2.4 5.8 0 4.52-3.68 8.2-8.2 8.2zm4.49-6.14c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.44 1.03 2.61c.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.61.19 1.16.17 1.6.1 1.06-.16 2.2-.9 2.51-1.77.31-.87.31-1.62.22-1.77-.09-.16-.25-.25-.5-.38z"/>
+          </svg>
+          <span>Order via WA</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 3. HERO SECTION ==================== -->
+    <section class="hero" id="beranda">
+      <div class="container hero-layout">
+        <!-- Hero Left Column -->
+        <div class="hero-content">
+          <h1 class="hero-headline">
+            Stok makanan beku lezat, <em>praktis untuk keluarga.</em>
+          </h1>
+
+          <p class="hero-subhead">
+            Sajian aneka olahan daging pilihan yang diolah bersih dan dibekukan cepat. Matang sempurna dalam 5 menit—solusi pas untuk bekal sekolah kilat, sarapan hangat, hingga camilan santai sore di rumah.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#produk" class="btn btn-primary">
+              <span>Lihat Menu & Harga</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20order" target="_blank" rel="noopener" class="btn btn-secondary">
+              Chat WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Column (Visual) -->
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="images/kanzler_nugget.jpg" alt="Sajian Kanzler Crispy Chicken Nugget Bundow" class="hero-photo">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. TENTANG KAMI ==================== -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">01 — TENTANG KAMI</span>
+          <h2 class="section-title">Kisah di balik rasa dapur <em>Bundow</em></h2>
+          <p class="section-desc">Menghadirkan hidangan praktis keluarga tanpa mengorbankan kualitas bahan dan cita rasa otentik.</p>
+        </div>
+
+        <div class="about-magazine">
+          <div class="about-photo-wrapper">
+            <img src="images/tomyum.jpg" alt="Sajian Tomyum lezat dan hangat Bundow Frozen Food">
+            <div class="about-tag-overlay">
+              <span class="tag-year">EST. 2024</span>
+              <span class="tag-location">Bukit Kencana Residence</span>
+            </div>
+          </div>
+
+          <div class="about-narrative">
+            <span class="pill-category">Filosofi Dapur Kami</span>
+            <h3 class="narrative-heading">Bermula dari kebutuhan makanan praktis, higienis, dan ramah kantong.</h3>
+            
+            <p>
+              Bundow berawal dari pengalaman nyata di rumah: kesibukan pagi sering kali membuat persiapan makanan terasa terburu-buru. Kami hadir menyediakan makanan beku olahan yang <strong>mudah dimasak dalam hitungan menit</strong> dengan rasa gurih seimbang yang disukai anak-anak hingga orang dewasa.
+            </p>
+
+            <div class="craft-points">
+              <div class="craft-point">
+                <span class="craft-num">01</span>
+                <div>
+                  <strong>Bahan Baku Terpilih</strong>
+                  <p>Hanya menggunakan daging ayam dan sapi segar tanpa campuran bahan kimia pengawet berbahaya.</p>
+                </div>
+              </div>
+              <div class="craft-point">
+                <span class="craft-num">02</span>
+                <div>
+                  <strong>Porsi Pas untuk Keluarga</strong>
+                  <p>Dikemas dalam takaran pas untuk 3 hingga 4 kali santap keluarga agar kesegaran selalu optimal.</p>
+                </div>
+              </div>
+              <div class="craft-point">
+                <span class="craft-num">03</span>
+                <div>
+                  <strong>Layanan Cepat Area Sekitar</strong>
+                  <p>Melayani pengiriman kurir instan dan pengambilan langsung (pick-up) di Bukit Kencana Residence.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-specs-row">
+              <div class="spec-cell">
+                <small>Waktu Operasional</small>
+                <strong>08.00 – 21.00 WIB</strong>
+              </div>
+              <div class="spec-cell">
+                <small>Ketahanan Suhu Beku</small>
+                <strong>Tahan 2–3 Bulan</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. STANDAR MUTU (ASYMMETRIC GRID) ==================== -->
+    <section class="section bg-soft" id="keunggulan">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">02 — STANDAR MUTU</span>
+          <h2 class="section-title">Komitmen kualitas di setiap <em>kemasan</em></h2>
+          <p class="section-desc">Penerapan standar higienis demi keamanan dan kepuasan santapan keluarga Anda.</p>
+        </div>
+
+        <div class="standards-grid">
+          <!-- Featured Anchor Card -->
+          <article class="standard-hero-card">
+            <div class="hero-card-left">
+              <span class="pill-category">Teknologi Penyimpanan</span>
+              <h3>Kemasan Vacuum Food-Grade Kedap Udara</h3>
+              <p>Setiap pack produk diproses kedap udara untuk mencegah kontaminasi dari luar dan menjaga tekstur daging tetap empuk juicy tanpa mengalami freezer burn.</p>
+              
+              <ul class="checklist">
+                <li><span class="check-icon">✓</span> Bebas udara, anti bocor & tahan aroma kulkas</li>
+                <li><span class="check-icon">✓</span> Petunjuk cara masak tercantum jelas di kemasan</li>
+                <li><span class="check-icon">✓</span> Penguncian rasa bumbu alami tetap terjaga</li>
+              </ul>
+            </div>
+            <div class="hero-card-right">
+              <div class="freeze-gauge">
+                <span class="gauge-temp">-18°C</span>
+                <span class="gauge-caption">Suhu Optimal Cold-Chain</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 Distinct Supporting Feature Cards -->
+          <article class="standard-item-card">
+            <div class="card-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+            </div>
+            <h4>Daging Lebih Dominan</h4>
+            <p>Proporsi daging ayam dan sapi terasa berbobot, gurih nikmat, bukan sekadar adonan tepung tebal.</p>
+          </article>
+
+          <article class="standard-item-card">
+            <div class="card-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="3" width="15" height="13"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h4>Pengiriman Cepat Dingin</h4>
+            <p>Pesanan dikirim memakai kurir instan atau ice pack khusus agar produk tiba tetap beku sempurna.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. KATALOG PRODUK ==================== -->
+    <section class="section" id="produk">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">03 — MENU PILIHAN</span>
+          <h2 class="section-title">Katalog olahan beku siap masak</h2>
+          <p class="section-desc">Pilihan menu lezat siap saji dalam 5–10 menit. Lengkap dengan takaran porsi dan harga transparan.</p>
+        </div>
+
+        <!-- Filter Toolbar -->
+        <div class="filter-toolbar">
+          <button class="filter-btn active" data-filter="all">Semua Menu</button>
+          <button class="filter-btn" data-filter="ayam">Olahan Ayam</button>
+          <button class="filter-btn" data-filter="camilan">Camilan & Kuah</button>
+          <button class="filter-btn" data-filter="daging">Olahan Daging & Sosis</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-container">
+          <!-- Product 1: Champ Nugget Crispy -->
+          <article class="product-card" data-category="ayam">
+            <div class="product-media">
+              <span class="corner-ribbon">Terlaris</span>
+              <img src="images/champ_crispy.jpg" alt="Champ Nugget Crispy Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Goreng</span>
+                <span>Air Fryer</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Olahan Ayam</span>
+                <span class="portion-label">450 gr (±20 pcs)</span>
+              </div>
+              <h3 class="product-title">Champ Nugget Crispy</h3>
+              <p class="product-desc">Nugget ayam lezat dari Champ dengan balutan tepung renyah keemasan. Tekstur empuk dan gurih pas untuk sarapan dan bekal praktis.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 28.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20Champ%20Nugget%20Crispy%20(Rp28.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Spicy Chicken Wings -->
+          <article class="product-card" data-category="ayam">
+            <div class="product-media">
+              <img src="images/spicy%20wing.jpg" alt="Spicy Chicken Wings Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Panggang</span>
+                <span>Goreng</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Olahan Ayam</span>
+                <span class="portion-label">500 gr (6–8 potong)</span>
+              </div>
+              <h3 class="product-title">Spicy Chicken Wings</h3>
+              <p class="product-desc">Sayap ayam marinasi bumbu pedas manis gurih yang meresap sampai ke tulang. Tinggal dipanggang teflon atau digoreng renyah.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 35.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20Spicy%20Chicken%20Wings%20(Rp35.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: Champ Nugget Crumb -->
+          <article class="product-card" data-category="ayam">
+            <div class="product-media">
+              <span class="corner-ribbon ribbon-accent">Favorit</span>
+              <img src="images/crumble%20champ.jpg" alt="Champ Nugget Crumb Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Goreng</span>
+                <span>Air Fryer</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Olahan Ayam</span>
+                <span class="portion-label">450 gr</span>
+              </div>
+              <h3 class="product-title">Champ Nugget Crumb</h3>
+              <p class="product-desc">Nugget ayam olahan Champ berbalut breadcrumb renyah istimewa. Renyah di luar dan empuk lembut di dalam, favorit anak-anak.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 27.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20Champ%20Nugget%20Crumb%20(Rp27.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4: Champ Sosis Ayam -->
+          <article class="product-card" data-category="daging">
+            <div class="product-media">
+              <img src="images/champ_sosis.jpg" alt="Champ Sosis Ayam Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Goreng</span>
+                <span>Bakar</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Olahan Sosis</span>
+                <span class="portion-label">375 gr (15 pcs)</span>
+              </div>
+              <h3 class="product-title">Champ Sosis Ayam</h3>
+              <p class="product-desc">Sosis ayam lezat dari Champ dengan cita rasa gurih nikmat. Enak digoreng, dibakar, atau jadi isian mie dan nasi goreng.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 22.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20Champ%20Sosis%20Ayam%20(Rp22.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5: Fiesta French Fries -->
+          <article class="product-card" data-category="camilan">
+            <div class="product-media">
+              <span class="corner-ribbon">Renyah</span>
+              <img src="images/kentang_fiesta.jpg" alt="Fiesta French Fries Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Goreng</span>
+                <span>Air Fryer</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Camilan</span>
+                <span class="portion-label">500 gr (Shoestring)</span>
+              </div>
+              <h3 class="product-title">Fiesta French Fries</h3>
+              <p class="product-desc">Kentang goreng shoestring kualitas premium dari Fiesta. Tekstur garing renyah di luar dan lembut di dalam ala resto cepat saji.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 25.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20Fiesta%20French%20Fries%20(Rp25.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6: So Eco Sosis Hemat -->
+          <article class="product-card" data-category="daging">
+            <div class="product-media">
+              <img src="images/soeco.jpg" alt="So Eco Sosis Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Goreng</span>
+                <span>Tumis</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Olahan Daging</span>
+                <span class="portion-label">500 gr (Ekonomis)</span>
+              </div>
+              <h3 class="product-title">So Eco Sosis Hemat</h3>
+              <p class="product-desc">Pilihan olahan makanan beku lezat dan ramah di kantong dari So Eco. Praktis disajikan sebagai lauk harian maupun campuran tumisan.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 20.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20So%20Eco%20Sosis%20(Rp20.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 7: Campur Sari Steamboat -->
+          <article class="product-card" data-category="camilan">
+            <div class="product-media">
+              <span class="corner-ribbon ribbon-accent">Spesial Kuah</span>
+              <img src="images/campur_sari.jpg" alt="Campur Sari Steamboat Bundow" loading="lazy">
+              <div class="cook-chips">
+                <span>Rebus</span>
+                <span>Kuah</span>
+                <span>Goreng</span>
+              </div>
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="cat-label">Camilan & Kuah</span>
+                <span class="portion-label">500 gr (Aneka Bentuk)</span>
+              </div>
+              <h3 class="product-title">Campur Sari Steamboat</h3>
+              <p class="product-desc">Kombinasi aneka olahan bakso seafood, dumpling, dan fish cake segar. Sangat lezat disajikan dalam kuah tomyum hangat atau sup keluarga.</p>
+              
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Harga / Pack</small>
+                  <strong class="price">Rp 32.000</strong>
+                </div>
+                <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20Campur%20Sari%20Steamboat%20(Rp32.000)" target="_blank" rel="noopener" class="btn-order">
+                  <span>Pesan WA</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. TIM PENGEMBANG (KELOMPOK 9) ==================== -->
+    <section class="section bg-soft" id="tim">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">04 — TIM PENGEMBANG</span>
+          <h2 class="section-title">Kelompok 9 VII Fushilat</h2>
+          <p class="section-desc">Website profil usaha ini disusun secara kolaboratif untuk Praktikum Ujian Akhir dengan pembagian peran yang terarah.</p>
+        </div>
+
+        <div class="team-showcase">
+          <!-- Member 1: Rasyid -->
+          <article class="member-card">
+            <div class="member-top">
+              <div class="member-photo-wrap">
+                <img src="images/rasyid.jpg" alt="Foto M. Rasyid Alamsyah" class="member-photo">
+              </div>
+              <span class="member-num">01</span>
+            </div>
+            <div class="member-info">
+              <span class="role-badge">pembuat proyek</span>
+              <h3 class="member-name">M. Rasyid Alamsyah</h3>
+              <p class="member-desc">Bertanggung jawab atas kepemimpinan tim, riset produk olahan Bundow, penyusunan narasi bisnis, serta koordinasi keseluruhan materi proyek.</p>
+            </div>
+            <div class="member-footer">
+              <span class="spec-tag">Project Leader & Research</span>
+            </div>
+          </article>
+
+          <!-- Member 2: Yoga -->
+          <article class="member-card">
+            <div class="member-top">
+              <div class="member-photo-wrap">
+                <img src="images/yoga.jpg" alt="Foto Yoga" class="member-photo">
+              </div>
+              <span class="member-num">02</span>
+            </div>
+            <div class="member-info">
+              <span class="role-badge">pencari image/foto</span>
+              <h3 class="member-name">Yoga</h3>
+              <p class="member-desc">Mengembangkan fondasi kode semantik HTML5, arsitektur komponen katalog produk, meta aksesibilitas, dan tata letak struktur.</p>
+            </div>
+            <div class="member-footer">
+              <span class="spec-tag">fotografi</span>
+            </div>
+          </article>
+
+          <!-- Member 3: Devandra -->
+          <article class="member-card">
+            <div class="member-top">
+              <div class="member-photo-wrap">
+                <img src="images/devan.jpg" alt="Foto Devandra" class="member-photo">
+              </div>
+              <span class="member-num">03</span>
+            </div>
+            <div class="member-info">
+              <span class="role-badge">kerangka html</span>
+              <h3 class="member-name">Devandra</h3>
+              <p class="member-desc">Bertanggung jawab merancang struktur web, estetika desain visual responsif, integrasi katalog menu produk, dan optimalisasi tampilan antarmuka.</p>
+            </div>
+            <div class="member-footer">
+              <span class="spec-tag">Frontend Developer & UI/UX</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. TESTIMONI ==================== -->
+    <section class="section" id="testimoni">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">05 — ULASAN PELANGGAN</span>
+          <h2 class="section-title">Apa kata pelanggan tentang <em>Bundow?</em></h2>
+          <p class="section-desc">Ulasan jujur dari keluarga dan pembeli setia produk makanan beku kami.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <article class="review-card">
+            <div class="review-header">
+              <span class="review-context">Stok Bekal Pagi</span>
+              <span class="stars-gold">★★★★★</span>
+            </div>
+            <blockquote class="review-quote">
+              “Nugget ayamnya berasa banget serat daging aslinya, bukan cuma adonan tepung tebal. Anak-anak suka sekali untuk bekal sekolah kilat. Digoreng 5 menit langsung renyah dan gurih alami.”
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar">AP</div>
+              <div>
+                <strong class="author-name">Aditya Pratama</strong>
+                <span class="author-role">Ibu Rumah Tangga •Warga Bukit Kencana</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="review-card">
+            <div class="review-header">
+              <span class="review-context">Camilan Sore Hari</span>
+              <span class="stars-gold">★★★★★</span>
+            </div>
+            <blockquote class="review-quote">
+              “Dimsum ayam udangnya montok dan kenyal gurih. Ditambah chili oil racikannya yang sedap dan wangi. Pengiriman cepat, waktu sampai kemasan vacuum masih beku padat!”
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar">SN</div>
+              <div>
+                <strong class="author-name">Santi Novitasari</strong>
+                <span class="author-role">Karyawan Swasta • Penggemar Dimsum</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="review-card">
+            <div class="review-header">
+              <span class="review-context">Menu Santai Akhir Pekan</span>
+              <span class="stars-gold">★★★★★</span>
+            </div>
+            <blockquote class="review-quote">
+              “Spicy chicken wings-nya bumbunya meresap sampai ke tulang. Tinggal dipanggang sebentar di teflon, rasanya mirip menu restoran. Adminnya juga ramah banget melayani order!”
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar">AR</div>
+              <div>
+                <strong class="author-name">Ardiansyah</strong>
+                <span class="author-role">Mahasiswa  Penggemar Kuliner Praktis</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. FAQ ACCORDION ==================== -->
+    <section class="section bg-soft" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">06 — PERTANYAAN UMUM</span>
+          <h2 class="section-title">Hal yang sering ditanyakan</h2>
+          <p class="section-desc">Temukan jawaban cepat seputar cara pemesanan, penyimpanan, hingga metode pengiriman.</p>
+        </div>
+
+        <div class="faq-container">
+          <details class="faq-card" open>
+            <summary class="faq-summary">
+              <span class="faq-badge">01</span>
+              <span class="faq-question">Bagaimana cara memesan produk Bundow?</span>
+              <span class="faq-chevron"></span>
+            </summary>
+            <div class="faq-body">
+              <p>Pemesanan sangat mudah! Klik tombol <strong>Pesan WA</strong> pada menu katalog yang diinginkan, atau hubungi nomor WhatsApp kami di <code>+62 889-225-7749</code>. Sebutkan nama menu dan jumlah pack yang ingin dipesan.</p>
+            </div>
+          </details>
+
+          <details class="faq-card">
+            <summary class="faq-summary">
+              <span class="faq-badge">02</span>
+              <span class="faq-question">Berapa lama produk Bundow bertahan di freezer?</span>
+              <span class="faq-chevron"></span>
+            </summary>
+            <div class="faq-body">
+              <p>Dalam kondisi kemasan vacuum belum dibuka dan disimpan di freezer bersuhu <strong>-18°C</strong>, produk dapat bertahan dengan kualitas rasa optimal hingga <strong>2–3 bulan</strong>.</p>
+            </div>
+          </details>
+
+          <details class="faq-card">
+            <summary class="faq-summary">
+              <span class="faq-badge">03</span>
+              <span class="faq-question">Apakah melayani pengiriman kurir instan atau ambil di lokasi?</span>
+              <span class="faq-chevron"></span>
+            </summary>
+            <div class="faq-body">
+              <p>Ya! Untuk area sekitar Bukit Kencana Residence, kami melayani kurir instan (GoSend/GrabExpress) maupun ambil langsung (pick-up) ke dapur kami.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. CTA BANNER ==================== -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="cta-banner">
+          <span class="cta-overline">STOK MAKANAN PRAKTIS SEKARANG</span>
+          <h2 class="cta-title">Siapkan hidangan hangat & lezat kapan saja di dapur Anda.</h2>
+          <p class="cta-desc">Hubungi kami via WhatsApp untuk pemesanan hari ini atau informasi ketersediaan menu terbaru.</p>
+          
+          <div class="cta-buttons">
+            <a href="https://wa.me/628892257749?text=Halo%20Bundow,%20saya%20mau%20pesan%20frozen%20food" target="_blank" rel="noopener" class="btn btn-cta-wa">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.06c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.16 8.16 0 0 1-1.25-4.29c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.4 3.61 2.4 5.8 0 4.52-3.68 8.2-8.2 8.2zm4.49-6.14c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.44 1.03 2.61c.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.61.19 1.16.17 1.6.1 1.06-.16 2.2-.9 2.51-1.77.31-.87.31-1.62.22-1.77-.09-.16-.25-.25-.5-.38z"/>
+              </svg>
+              <span>Chat WhatsApp Sekarang</span>
+            </a>
+            <button class="btn btn-cta-copy" id="copyBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Salin Nomor WA</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 11. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <a href="#beranda" class="brand brand-light">
+          <span class="brand-name">bun<strong>dow</strong><span class="brand-dot">.</span></span>
+        </a>
+        <p class="footer-tagline">
+          Penyedia makanan beku praktis, lezat, dan higienis untuk keluarga. Dibuat dengan bahan baku segar pilihan dan kemasan kedap udara.
+        </p>
+        <div class="halal-label">
+          <span class="halal-dot">✓</span>
+          <span>100% Halal & Bahan Segar Pilihan</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Navigasi Halaman</h4>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang Usaha</a></li>
+          <li><a href="#keunggulan">Standar Mutu</a></li>
+          <li><a href="#produk">Katalog Menu</a></li>
+          <li><a href="#tim">Tim Kelompok 9</a></li>
+          <li><a href="#faq">Panduan & FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Informasi Dapur</h4>
+        <div class="footer-contact-items">
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Lokasi Dapur</strong>
+              <p>Bukit Kencana Residence, Blok k2 No. 3</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="14" height="20" x="5" y="2" rx="2" ry="2"/>
+                <path d="M12 18h.01"/>
+              </svg>
+            </span>
+            <div>
+              <strong>WhatsApp Resmi</strong>
+              <p>+62 889-225-7749</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Waktu Pelayanan</strong>
+              <p>Setiap Hari: 08.00 – 21.00 WIB</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        © <span id="year">2026</span> <strong>Bundow Frozen Food</strong> — Kelompok 9 VII Fushilat Praktikum Ujian Akhir.
+      </div>
+      <div class="footer-pills">
+        <span>Praktis</span>  <span>Higienis</span>  <span>Bergizi</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
